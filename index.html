@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App | Malika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <div class="card">
+
+      <h1 class="title">Weather App</h1>
+
+      <!-- Search -->
+      <div class="search">
+        <input type="text" placeholder="Enter city name" id="cityInput" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <!-- Loading -->
+      <div class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather...</p>
+      </div>
+
+
+      <!-- Weather Info -->
+      <div class="weather hidden">
+        <h2 id="cityName"></h2>
+
+        <div class="temp">
+          <div id="animatedIcon" class="icon"></div>
+          <span id="temperature"></span>
+        </div>
+
+        <p id="description"></p>
+
+        <div class="details">
+          <div>
+            <span>Humidity</span>
+            <p id="humidity"></p>
+          </div>
+          <div>
+            <span>Wind</span>
+            <p id="wind"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Error -->
+      <p class="error hidden">City not found ❌</p>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
